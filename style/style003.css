@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.item {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 10px;
+  justify-content: space-between;
+  height: 85px;
+  padding-inline: 20px;
+  position: fixed;
+  background-color: blueviolet;
+  width: 100%;
+}
+.paye {
+  display: flex;
+  gap: 50px;
+  flex-direction: row-reverse;
+}
+.image {
+  display: flex;
+  align-items: center;
+  height: 10vh;
+  float: left;
+}
+.img {
+  display: flex;
+  flex-direction: row-reverse;
+  border: 50 px;
+}
+.ok {
+  margin: 30px;
+}
+.titer001 {
+  background-color: blue;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 20px;
+  margin: 50px;
+  border: 52px;
+  padding-inline: 20px;
+  gap: 26px;
+  align-content: safe;
+  height: 50vh;
+}
+
+.t2 {
+  padding-top: 20%;
+}
+.position {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: 1fr;
+  gap: 50px;
+  padding: 50px;
+  position: fixed;
+  top: 200px;
+}
+.pbox {
+  background-color: red;
+  padding: 50px;
+}
+@media screen and (max-width: 800px) {
+  .nosservise {
+    grid-template-columns: 1fr;
+  
+  flex-direction:column };
+}
